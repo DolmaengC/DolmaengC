@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:3A506B&height=180&section=header&text=DolmaengC&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Junhyeok%20Choi%20%7C%20BCI%20Researcher%20%26%20Developer&descAlignY=58" alt="DolmaengC header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:3A506B&height=180&section=header&text=DolmaengC&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Junhyeok%20Choi%20%7C%20BCI%20Researcher%20and%20Developer&descAlignY=58" alt="DolmaengC header" />
 
 # 최준혁 | Junhyeok Choi | DolmaengC
 
